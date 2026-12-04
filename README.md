@@ -14,6 +14,7 @@ MSc Electrical Engineering at Politecnico di Milano · BSc Informatics and Telec
 - **Live on the web, the App Store and Google Play** from a single codebase, in **6 languages**: English, Greek, Italian, Spanish, Chinese and Russian.
 - A drill editor in 2D and **live 3D** (Three.js) with animated playback, 3D player poses from a Blender pipeline and export to PDF, image and video.
 - Live match capture with automatic analysis, training load and wellness analytics, AI drill generation and Stripe subscriptions.
+- **650,000+ lines of code** in TypeScript, SQL and Python across 3,400 files, translations not counted.
 - **13,000+ automated tests**, **290+ database migrations** with row-level security, CI/CD with GitHub Actions.
 
 ### Daedalus
