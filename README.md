@@ -19,7 +19,7 @@ MSc Electrical Engineering at Politecnico di Milano · BSc Informatics and Telec
 
 ### Daedalus
 
-My own AI engineering system, built on Claude Code and kept private. Every eCoach release goes through it.
+My own AI engineering team, built on Claude Code. It plans, writes, tests and reviews code alongside me, so I get to spend my time on the ideas and the decisions. It's private for now.
 
 ### SLEED · since 2023
 
