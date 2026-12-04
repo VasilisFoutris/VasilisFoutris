@@ -5,6 +5,7 @@ Software engineer in Milan. I study for an MSc in Electrical Engineering at Poli
 ## Now
 
 - **eCoach** ([ecoachapp.com](https://ecoachapp.com)), founder. Sports Management, Redesigned. A coaching workspace for football, basketball, volleyball, tennis and padel, live on the web, the App Store and Google Play. Drill editor in 2D and live 3D, session planning, tactics boards, live match capture and training load analytics, in four languages.
+- **Daedalus**, my multi-agent engineering pipeline for Claude Code. Five specialised agents (architect, developer, QA, product tester, security) run through one command, with gate scripts for translations, screen sizes, performance, browser usability tests and security review. It also measures the cost of every run per model and stage.
 - **SLEED**, software engineer since 2023. High traffic e-shops for Greek and international brands on NopCommerce and ASP.NET Core, each with more than 50,000 customers.
 
 ## Hackathons
