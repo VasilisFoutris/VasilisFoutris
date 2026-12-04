@@ -11,14 +11,14 @@ MSc Electrical Engineering at Politecnico di Milano · BSc Informatics and Telec
 *Sports Management, Redesigned.* Founder and full-stack developer: I designed and built it end to end.
 
 - One coaching workspace for **5 sports**: football, basketball, volleyball, tennis and padel.
-- **Live on the web, the App Store and Google Play** from a single codebase, in **4 languages**.
+- **Live on the web, the App Store and Google Play** from a single codebase, in **6 languages**: English, Greek, Italian, Spanish, Chinese and Russian.
 - A drill editor in 2D and **live 3D** (Three.js) with animated playback, 3D player poses from a Blender pipeline and export to PDF, image and video.
 - Live match capture with automatic analysis, training load and wellness analytics, AI drill generation and Stripe subscriptions.
-- **2,100+ automated tests**, **180+ database migrations** with row-level security, CI/CD with GitHub Actions.
+- **13,000+ automated tests**, **290+ database migrations** with row-level security, CI/CD with GitHub Actions.
 
 ### Daedalus
 
-My multi-agent engineering pipeline for Claude Code. **Five specialised AI agents** (architect, developer, QA, product tester, security) take a change from plan to release through one command. Deterministic gates check every locale, every screen size, measured performance, usability in a real browser and an independent security review. Every run is costed per model and stage, so the expensive models only work when a change deserves them.
+My own AI engineering system, built on Claude Code and kept private. Every eCoach release goes through it.
 
 ### SLEED · since 2023
 
