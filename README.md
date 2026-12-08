@@ -27,8 +27,8 @@ Software engineer on high-traffic e-shops for leading Greek and international br
 
 ## Hackathons
 
+- 🥇 **Hack The Transaction, Milan, December 2026, 1st place.** With team Cosign: [one verified person behind every ticket purchase, even when an AI agent buys](https://github.com/VasilisFoutris/hack-the-transaction).
 - 🥇 **Athens Unikraft Hackathon 2023, 1st place.** My binary optimisation work was merged into the open-source Unikraft codebase.
-- **Hack The Transaction**, Milan, December 2026.
 
 ## Selected work
 
